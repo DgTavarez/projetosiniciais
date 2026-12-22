@@ -16,12 +16,11 @@ public class ConsultaFaseDireta {
         String token = System.getenv("SIJUR_TOKEN");
 
         // Número do expediente
-        String expediente = "01.000.00001/2021";
+        String expediente = System.getenv("SIJUR_EXPEDIENTE");
 
         // Endereço da API
-        String urlBase =
-                "https://sijur-api-expediente-des.apps.nprd.caixa"
-                        + "/sijur-api-expediente/v1/fase/consultar";
+        String urlBase = String urlBase = System.getenv("SIJUR_URL");
+
 
         // Codificar o expediente
         String expedienteCodificado =
